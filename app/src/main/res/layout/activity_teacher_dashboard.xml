@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@android:color/white">
+
+        <TextView
+            android:id="@+id/tvWelcomeTeacher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome, Teacher!"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:ellipsize="none"
+            android:scrollHorizontally="false" />
+
+        <!-- Class / Subject Name -->
+        <EditText
+            android:id="@+id/etClassName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Class / Subject Name"
+            android:textColor="@android:color/black"
+            android:inputType="text"
+            android:padding="12dp"
+            android:minHeight="48dp" />
+
+        <!-- Start Time -->
+        <EditText
+            android:id="@+id/etStartTime"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="Start Time"
+            android:textColor="@android:color/black"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            android:layout_marginTop="12dp" />
+
+        <!-- End Time -->
+        <EditText
+            android:id="@+id/etEndTime"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="End Time"
+            android:textColor="@android:color/black"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            android:layout_marginTop="12dp" />
+
+        <!-- Save Class Button -->
+        <Button
+            android:id="@+id/btnSaveClass"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Start Class / Record Location"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginTop="16dp"
+            android:minHeight="48dp"
+            android:padding="12dp" />
+
+        <!-- Class Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Class:"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"
+            android:ellipsize="none"
+            android:scrollHorizontally="false" />
+
+        <Spinner
+            android:id="@+id/spinnerClasses"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:minHeight="48dp"
+            android:padding="12dp" />
+
+        <!-- Students Attendance -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Students Attendance:"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"
+            android:ellipsize="none"
+            android:scrollHorizontally="false" />
+
+        <ListView
+            android:id="@+id/lvStudents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:divider="@android:color/darker_gray"
+            android:dividerHeight="1dp"
+            android:scrollbars="vertical"
+            android:padding="8dp" />
+
+    </LinearLayout>
+</ScrollView>

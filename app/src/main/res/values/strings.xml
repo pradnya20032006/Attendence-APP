@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GeoFenceAttendance</string>
+    <string-array name="roles_array">
+        <item>Student</item>
+        <item>Teacher</item>
+    </string-array>
+</resources>

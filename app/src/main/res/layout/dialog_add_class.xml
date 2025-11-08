@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/etSubject"
+        android:hint="Subject"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="12dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/etStartTime"
+        android:hint="Start Time (HH:mm)"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="time"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/etEndTime"
+        android:hint="End Time (HH:mm)"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="time"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/etLat"
+        android:hint="Latitude"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/etLng"
+        android:hint="Longitude"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/etRadius"
+        android:hint="Radius (meters)"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"
+        android:minHeight="48dp"/>
+</LinearLayout>

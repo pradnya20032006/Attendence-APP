@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayoutStudent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/tvWelcomeStudent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome, Student!"
+        android:textSize="20sp"
+        android:textColor="@android:color/black"
+        android:padding="12dp"
+        android:textStyle="bold"
+        android:ellipsize="none"
+        android:scrollHorizontally="false" />
+
+    <Button
+        android:id="@+id/btnLoadClasses"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:minHeight="48dp"
+        android:text="Load Classes"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#1565C0"
+        android:layout_marginTop="16dp" />
+
+    <Button
+        android:id="@+id/btnChooseSubjects"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:minHeight="48dp"
+        android:text="Choose Subjects"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#0D47A1"
+        android:layout_marginTop="12dp" />
+
+    <ListView
+        android:id="@+id/lvClasses"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

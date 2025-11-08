@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "886532390791",
+    "project_id": "new-attendence-cf4e7",
+    "storage_bucket": "new-attendence-cf4e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886532390791:android:143f45362b11b670329d22",
+        "android_client_info": {
+          "package_name": "com.example.newattendence"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8IBS1sr8-5TPHYg6fyv7goo1OQhZEFao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
